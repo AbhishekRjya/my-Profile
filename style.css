@@ -1,0 +1,28 @@
+h1 {
+  text-align: center;
+  font-size: 50px;
+  text-decoration: none;
+  text-transform: capitalize;
+}
+#About {
+  color: darkred;
+  background-color: lightblue;
+  padding: 20px;
+  margin: 30px;
+  border: 3px double blue;
+  border-radius: 50px;
+  text-align: center;
+  font-size: 40px;
+  font-weight: 700;
+}
+.important {
+  background-color: yellow;
+  font-family: cursive;
+  font-style: italic;
+  line-height: 1.5;
+}
+footer {
+  background-color: black;
+  color: white;
+  padding: 15px;
+}
